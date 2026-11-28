@@ -330,7 +330,7 @@ $("#btnCertificate").click(function(){
 		$("#address").focus();
 		return false;
 	}
-	alert(lang);
+	//alert(lang);
 	var url=window.location.href+"createPDF?name="+name+"&address="+address+"&wpm="+wpm+"&accuracy="+accuracy.toFixed(2)+"&lang="+lang;
 	window.open(url,"_blank");
 });

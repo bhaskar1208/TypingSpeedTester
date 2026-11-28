@@ -34,6 +34,7 @@
                                         <select class="form-control" id="language" name="language" title="Select your test language">
                                             <option value="english" selected>ENGLISH</option>
                                             <option value="assamese">ASSAMESE</option>
+                                            <option value="hindi"> HINDI </option>
                                         </select>
                                     </div>
                                 </div>

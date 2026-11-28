@@ -17,9 +17,6 @@ public class MainController {
 	}
 	@GetMapping("getRandomString")
 	public @ResponseBody String getRandomString(@RequestParam("lang") String lang) {
-		//String str=GetRandomString.randomString();
-		String str=GetRandomString.randomString(lang);
-		//System.out.println(str);
-		return str;
+		return GetRandomString.randomString(lang);
 	}
 }
